@@ -123,4 +123,4 @@ After execution, the following outputs are generated based on the chosen mode:
 - `artifacts/run_<id>/predictions/predictions.csv` — Model predictions on the dataset.
 - `artifacts/run_<id>/reports/report.md` — Execution report (generated in Full Mode).
 - `artifacts/run_<id>/reports/dry_run_report.md` — Preliminary report (generated in Dry-Run Mode).
-- `artifacts/run_<id>/reports/config_snapshot.yaml` — A backup snapshot of the configuration used for the run.
+- `artifacts/run_<id>/reports/config_snapshot.yaml` — A backup snapshot of the configuration used for the run.``

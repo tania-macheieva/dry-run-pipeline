@@ -1,0 +1,12 @@
+2026-04-22 19:28:21,715 | INFO | === START pipeline | run_id=20260422_192821 | dry_run=False ===
+2026-04-22 19:28:21,721 | INFO | Python: 3.12.3 | Platform: Linux-4.4.0-x86_64-with-glibc2.39
+2026-04-22 19:28:21,721 | INFO | Config: configs/config.yaml | Seed: 42 | Log: logs/run_20260422_192821.log
+2026-04-22 19:28:21,725 | INFO | Loaded data: shape=(300, 6), columns=['age', 'hours', 'absences', 'group', 'city', 'passed']
+2026-04-22 19:28:21,727 | INFO | After dedup: shape=(300, 6)
+2026-04-22 19:28:21,727 | INFO | Target distribution: {1: 202, 0: 98}
+2026-04-22 19:28:21,728 | INFO | Missing values per column: {'age': 0, 'hours': 0, 'absences': 0, 'group': 0, 'city': 0, 'passed': 0}
+2026-04-22 19:28:21,732 | INFO | Split: train=240, test=60 | test_size=0.2
+2026-04-22 19:28:21,746 | INFO | Model trained successfully.
+2026-04-22 19:28:21,791 | INFO | Metrics: {'accuracy': 0.6333333333333333, 'precision': 0.6551724137931034, 'recall': 0.95, 'f1': 0.7755102040816326, 'roc_auc': 0.5125}
+2026-04-22 19:28:21,793 | INFO | Model saved: artifacts/run_20260422_192821/models/model.joblib
+2026-04-22 19:28:21,798 | INFO | === PIPELINE COMPLETE | artifacts: artifacts/run_20260422_192821 ===

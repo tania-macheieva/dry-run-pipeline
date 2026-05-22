@@ -1,0 +1,10 @@
+2026-04-22 19:28:28,745 | INFO | === START pipeline | run_id=20260422_192828 | dry_run=True ===
+2026-04-22 19:28:28,751 | INFO | Python: 3.12.3 | Platform: Linux-4.4.0-x86_64-with-glibc2.39
+2026-04-22 19:28:28,751 | INFO | Config: configs/_tmp_dry_run_config.yaml | Seed: 42 | Log: logs/run_20260422_192828.log
+2026-04-22 19:28:28,754 | INFO | Loaded data: shape=(300, 6), columns=['age', 'hours', 'absences', 'group', 'city', 'passed']
+2026-04-22 19:28:28,780 | INFO | After dedup: shape=(300, 6)
+2026-04-22 19:28:28,781 | INFO | Target distribution: {1: 202, 0: 98}
+2026-04-22 19:28:28,783 | INFO | Missing values per column: {'age': 0, 'hours': 0, 'absences': 0, 'group': 0, 'city': 0, 'passed': 0}
+2026-04-22 19:28:28,783 | INFO | DRY-RUN mode: skipping training and evaluation.
+2026-04-22 19:28:28,793 | INFO | Dry-run report saved to: artifacts/run_20260422_192828/reports/dry_run_report.md
+2026-04-22 19:28:28,793 | INFO | === DRY-RUN COMPLETE | artifacts: artifacts/run_20260422_192828 ===
